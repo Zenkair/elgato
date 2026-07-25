@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Wala lang</title>
+ <style>
+   button {
+     display: block;
+     margin: auto;
+ }
+   p {
+    text-align: center;
+ }
+  #p3 {
+   display: block;
+   font-size: 50px;
+   color: pink;
+ }
+
+  #p4 {
+   display: block;
+   font-size: 30px;
+ }
+ </style>
+</head>
+<body>
+<p id="p1"></p>
+<p id="p2"></p>
+ <button type="button" onclick="buton1()">Don't click me</button>
+ <script>
+  let x = "ONTOG TOMBOYYYYY"
+  function buton1() {
+     window.alert(x);
+
+     document.getElementById("p1").innerHTML = 
+     '<span id="p4">sabi sayo wag moko I-Click e</span>';
+ 
+     document.getElementById("p2").innerHTML = 
+     '<span id="p3">tomboy tuloy si ontog</span>';
+ }
+ </script>
+</body>
+</html>
